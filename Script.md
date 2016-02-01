@@ -1,5 +1,6 @@
+### Base script
 
-````
+````vhg
 #!/bin/sh -e
 
 DAEMON="docker" #where is docker
@@ -77,4 +78,16 @@ case "$1" in
                 ;;
 esac
 exit 0
+````
+
+### start
+
+````start
+vhg start
+`````
+
+### stop
+
+````stop
+vhg stop
 ````
